@@ -8,7 +8,7 @@ During this section of the course, you will be coming up original stories and pi
 * [Article on Pixar's 22 Rules of Storytelling] (http://io9.gizmodo.com/5916970/the-22-rules-of-storytelling-according-to-pixar)
 
 **Guidelines and Rubric for Story Pitches**
-* You will be primarily graded on your presentation. Each pitch you present to the class will be graded out of 10 points. Points will be assigned as follows:
+You will be primarily graded on your presentation. Each pitch you present to the class will be graded out of 10 points. Points will be assigned as follows:
 * [0-2] points for Attention to Audience. A score of 2 points means that you engaged the audience and held their attention throughout your presentation with enthusiasm and clear focus.
 * [0-2] points for Clarity. A score of 2 points means there is no blatant ambiguity in your story. The meaning of events can be left open to interpretation, but there is no confusion about what exactly transpired.
 * [0-2] points for Presentation Length. 2 points means you were under 30 seconds with no question. 1 point for going slightly over (less than 5 seconds). 0 points for anything more than that.
