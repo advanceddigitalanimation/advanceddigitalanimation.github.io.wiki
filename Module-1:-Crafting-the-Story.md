@@ -1,5 +1,8 @@
 During this section of the course, you will be coming up original stories and pitching them for your proposed short films.
 
+**Required Viewing:**
+Please watch [this talk by Randy Nelson] (https://youtu.be/J-vUe9mJQag). VERY helpful for learning story approaches. It is long, so make sure you carve out time for it:
+
 **Assigned Readings:**
 * [Improvising the Story Spine](http://improvencyclopedia.org/games/Story_Spine.html)
 * [Using the Story Spine] (http://www.slideshare.net/vivmcwaters/story-spine)
