@@ -1,10 +1,6 @@
-Instead of assigning weekly homework or trying to micromanage your groups, homework for the rest of the semester will be based on two 'phases'. Consider phase 1 the class midterm. In about 6 weeks you will be graded and evaluated as a group on how well your project is meeting this list of expectations.
-
- 
+Consider phase 1 the class midterm. In about 6 weeks you will be graded and evaluated as a group on how well your project is meeting this list of expectations.
 
 This is tentative and may change before the deadline.
-
- 
 
 Rubric for Phase 1 (Ends by November 2nd)
 
