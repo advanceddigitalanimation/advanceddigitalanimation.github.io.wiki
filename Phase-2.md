@@ -1,4 +1,4 @@
-Now that the characters are finished being modeled (right?), it is time for a small subset of the teams to start rigging, and the rest of the team to focus on bringing other aspects of the short film together in preparation for the animation phase.
+Now that the characters are finished being modeled (right?), it is time for a small subset of each team to start rigging, and the rest of the team to focus on bringing other aspects of the short film together in preparation for the animation phase.
 
 **Before animation can begin, the animatic needs to be as finalized as possible. This means significant changes in response to critique every week moving forward. We expect to see these in class every Monday.**
 
