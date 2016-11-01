@@ -2,7 +2,7 @@ Now that the characters are finished being modeled (right?), it is time for a sm
 
 **Before animation can begin, the animatic needs to be as finalized as possible. This means significant changes in response to critique every week moving forward. We expect to see these in class every Monday.**
 
-The following items are expected to be completed in three weeks time. Certain deadlines may be extended upon request at the discretion of the staff, but this is not guaranteed.
+The following items are expected to be completed in three weeks time. Certain deadlines may be extended upon request at the discretion of the staff, but this is by no means guaranteed.
 
 * All characters are completely rigged and ready for animation.
  * Controllers for all joints and areas of movement.
