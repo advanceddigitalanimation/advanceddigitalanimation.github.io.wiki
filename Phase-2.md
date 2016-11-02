@@ -7,6 +7,7 @@ The following items are expected to be completed in three weeks time. Certain de
 * All characters are completely rigged and ready for animation.
  * Controllers for all joints and areas of movement.
   * Controllers should support advanced features such as 'squash and stretch'.
+  * Skin weights are polished and precise. Geodesic voxel bind is unlikely to completely fulfill this.
  * Completed facial rig (presumably using blendshapes).
  * Screenshots or renders demonstrating the rig performing key poses and facial expressions should be provided.
 * The animatic is polished and mostly finalized.
